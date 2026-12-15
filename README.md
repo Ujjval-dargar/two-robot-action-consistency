@@ -7,7 +7,7 @@ Sample Vote and Packet Cost coordinate two robots searching a 5 × 5 grid. The s
 Use Python 3.11 or newer. For a single 200-step mission per method in setting A, run
 
 ~~~sh
-python -m pip install -r requirements.txt
+python -m pip install "numpy>=2.0,<3" "scipy>=1.13,<2"
 python main.py
 ~~~
 
