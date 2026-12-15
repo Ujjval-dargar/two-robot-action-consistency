@@ -1,0 +1,36 @@
+blocked,moves,prior,algorithm,not_ac,comm,seconds
+0,4,MaxEntropy-Init,Baseline-II,169.35,0.0,0.69404
+0,4,MaxEntropy-Init,Baseline-I,0.0,400.0,0.05555
+0,4,MaxEntropy-Init,ENFORCEAC,0.0,172.9,0.41374
+0,4,MaxEntropy-Init,Sample vote,0.0,79.4,0.48347
+0,4,MaxEntropy-Init,Packet cost,0.0,77.4,0.93808
+0,4,Entropy-Init,Baseline-II,170.85,0.0,0.70063
+0,4,Entropy-Init,Baseline-I,0.0,400.0,0.05972
+0,4,Entropy-Init,ENFORCEAC,0.0,176.25,0.40869
+0,4,Entropy-Init,Sample vote,0.0,80.1,0.47993
+0,4,Entropy-Init,Packet cost,0.0,78.8,0.94151
+0,8,MaxEntropy-Init,Baseline-II,179.7,0.0,0.69398
+0,8,MaxEntropy-Init,Baseline-I,0.0,400.0,0.0574
+0,8,MaxEntropy-Init,ENFORCEAC,0.0,203.1,0.4356
+0,8,MaxEntropy-Init,Sample vote,0.0,85.4,0.52257
+0,8,MaxEntropy-Init,Packet cost,0.0,82.55,1.13121
+0,8,Entropy-Init,Baseline-II,182.55,0.0,0.70111
+0,8,Entropy-Init,Baseline-I,0.0,400.0,0.05785
+0,8,Entropy-Init,ENFORCEAC,0.0,206.0,0.43843
+0,8,Entropy-Init,Sample vote,0.0,87.0,0.51549
+0,8,Entropy-Init,Packet cost,0.0,85.45,1.12004
+20,8,MaxEntropy-Init,Baseline-II,179.7,0.0,0.70301
+20,8,MaxEntropy-Init,Baseline-I,3.75,360.0,0.06179
+20,8,MaxEntropy-Init,ENFORCEAC,9.3,190.35,0.42973
+20,8,MaxEntropy-Init,Sample vote,6.15,81.65,0.5067
+20,8,MaxEntropy-Init,Packet cost,5.9,78.1,1.18054
+20,8,Entropy-Init,Baseline-II,182.55,0.0,0.69599
+20,8,Entropy-Init,Baseline-I,4.0,360.0,0.05998
+20,8,Entropy-Init,ENFORCEAC,9.75,193.0,0.42987
+20,8,Entropy-Init,Sample vote,5.95,81.15,0.51337
+20,8,Entropy-Init,Packet cost,6.25,81.45,1.17775
+30,8,MaxEntropy-Init,Baseline-II,179.7,0.0,0.71033
+30,8,MaxEntropy-Init,Baseline-I,5.9,340.0,0.06045
+30,8,MaxEntropy-Init,ENFORCEAC,13.55,184.65,0.41874
+30,8,MaxEntropy-Init,Sample vote,9.2,77.2,0.51456
+30,8,MaxEntropy-Init,Packet cost,9.8,76.15,1.18309

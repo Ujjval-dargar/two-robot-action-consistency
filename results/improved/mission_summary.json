@@ -1,0 +1,1142 @@
+{
+  "always": {
+    "completed": 30,
+    "metrics": {
+      "delivered_messages": {
+        "mean": 400.0,
+        "ci95_low": 400.0,
+        "ci95_high": 400.0,
+        "n": 30
+      },
+      "data_messages": {
+        "mean": 400.0,
+        "ci95_low": 400.0,
+        "ci95_high": 400.0,
+        "n": 30
+      },
+      "control_messages": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "records": {
+        "mean": 400.0,
+        "ci95_low": 400.0,
+        "ci95_high": 400.0,
+        "n": 30
+      },
+      "disagreements": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "planning_seconds": {
+        "mean": 0.048965009986811005,
+        "ci95_low": 0.04267009360517859,
+        "ci95_high": 0.05525992636844342,
+        "n": 30
+      },
+      "average_entropy": {
+        "mean": 2.0690084377760822,
+        "ci95_low": 1.9993553409872782,
+        "ci95_high": 2.138661534564886,
+        "n": 30
+      },
+      "final_entropy": {
+        "mean": 2.297537793092565e-05,
+        "ci95_low": 1.036936826524779e-05,
+        "ci95_high": 3.5581387596603505e-05,
+        "n": 30
+      },
+      "verifier_evaluations": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "exact_risk_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sampled_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "pruned_readings": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sample_draws": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "inconclusive": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "conflicting_accepts": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      }
+    }
+  },
+  "never": {
+    "completed": 30,
+    "metrics": {
+      "delivered_messages": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "data_messages": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "control_messages": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "records": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "disagreements": {
+        "mean": 169.13333333333333,
+        "ci95_low": 166.81748160394076,
+        "ci95_high": 171.4491850627259,
+        "n": 30
+      },
+      "planning_seconds": {
+        "mean": 0.5885566933233349,
+        "ci95_low": 0.5262092292668511,
+        "ci95_high": 0.6509041573798188,
+        "n": 30
+      },
+      "average_entropy": {
+        "mean": 2.4324508663378994,
+        "ci95_low": 2.3292686483732514,
+        "ci95_high": 2.5356330843025474,
+        "n": 30
+      },
+      "final_entropy": {
+        "mean": 3.137103316199937e-05,
+        "ci95_low": 1.851988119954041e-05,
+        "ci95_high": 4.4222185124458336e-05,
+        "n": 30
+      },
+      "verifier_evaluations": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "exact_risk_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sampled_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "pruned_readings": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sample_draws": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "inconclusive": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "conflicting_accepts": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      }
+    }
+  },
+  "exact_selective": {
+    "completed": 30,
+    "metrics": {
+      "delivered_messages": {
+        "mean": 396.2,
+        "ci95_low": 395.34287506552624,
+        "ci95_high": 397.05712493447373,
+        "n": 30
+      },
+      "data_messages": {
+        "mean": 396.2,
+        "ci95_low": 395.34287506552624,
+        "ci95_high": 397.05712493447373,
+        "n": 30
+      },
+      "control_messages": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "records": {
+        "mean": 396.2,
+        "ci95_low": 395.34287506552624,
+        "ci95_high": 397.05712493447373,
+        "n": 30
+      },
+      "disagreements": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "planning_seconds": {
+        "mean": 0.5947761499970511,
+        "ci95_low": 0.5077990241739466,
+        "ci95_high": 0.6817532758201555,
+        "n": 30
+      },
+      "average_entropy": {
+        "mean": 2.0427919780026302,
+        "ci95_low": 1.9846879920719631,
+        "ci95_high": 2.100895963933297,
+        "n": 30
+      },
+      "final_entropy": {
+        "mean": 2.6177385143550363e-05,
+        "ci95_low": 1.547515714549998e-05,
+        "ci95_high": 3.687961314160075e-05,
+        "n": 30
+      },
+      "verifier_evaluations": {
+        "mean": 7906.666666666667,
+        "ci95_low": 7596.860921588728,
+        "ci95_high": 8216.472411744606,
+        "n": 30
+      },
+      "exact_risk_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sampled_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "pruned_readings": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sample_draws": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "inconclusive": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "conflicting_accepts": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      }
+    }
+  },
+  "exact_sync": {
+    "completed": 30,
+    "metrics": {
+      "delivered_messages": {
+        "mean": 370.0,
+        "ci95_low": 366.34664240929703,
+        "ci95_high": 373.65335759070297,
+        "n": 30
+      },
+      "data_messages": {
+        "mean": 185.0,
+        "ci95_low": 183.17332120464852,
+        "ci95_high": 186.82667879535148,
+        "n": 30
+      },
+      "control_messages": {
+        "mean": 185.0,
+        "ci95_low": 183.17332120464852,
+        "ci95_high": 186.82667879535148,
+        "n": 30
+      },
+      "records": {
+        "mean": 399.0,
+        "ci95_low": 398.41986178793616,
+        "ci95_high": 399.58013821206384,
+        "n": 30
+      },
+      "disagreements": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "planning_seconds": {
+        "mean": 0.2693734566596201,
+        "ci95_low": 0.2379451087861433,
+        "ci95_high": 0.30080180453309685,
+        "n": 30
+      },
+      "average_entropy": {
+        "mean": 2.04564782110408,
+        "ci95_low": 1.988228160735898,
+        "ci95_high": 2.103067481472262,
+        "n": 30
+      },
+      "final_entropy": {
+        "mean": 2.935618100176958e-05,
+        "ci95_low": 1.9396783001561408e-05,
+        "ci95_high": 3.931557900197775e-05,
+        "n": 30
+      },
+      "verifier_evaluations": {
+        "mean": 2796.266666666667,
+        "ci95_low": 2725.7204061142047,
+        "ci95_high": 2866.812927219129,
+        "n": 30
+      },
+      "exact_risk_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sampled_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "pruned_readings": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sample_draws": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "inconclusive": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "conflicting_accepts": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      }
+    }
+  },
+  "relaxed_sync": {
+    "completed": 30,
+    "metrics": {
+      "delivered_messages": {
+        "mean": 314.3666666666667,
+        "ci95_low": 306.77183455016774,
+        "ci95_high": 321.9614987831656,
+        "n": 30
+      },
+      "data_messages": {
+        "mean": 160.93333333333334,
+        "ci95_low": 157.35586662402517,
+        "ci95_high": 164.5108000426415,
+        "n": 30
+      },
+      "control_messages": {
+        "mean": 153.43333333333334,
+        "ci95_low": 149.37155689317734,
+        "ci95_high": 157.49510977348933,
+        "n": 30
+      },
+      "records": {
+        "mean": 393.53333333333336,
+        "ci95_low": 391.4981586527905,
+        "ci95_high": 395.5685080138762,
+        "n": 30
+      },
+      "disagreements": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "planning_seconds": {
+        "mean": 0.5003190066682388,
+        "ci95_low": 0.23491908842538406,
+        "ci95_high": 0.7657189249110936,
+        "n": 30
+      },
+      "average_entropy": {
+        "mean": 2.0553902378956486,
+        "ci95_low": 1.9846999565763308,
+        "ci95_high": 2.126080519214966,
+        "n": 30
+      },
+      "final_entropy": {
+        "mean": 8.238525137874927e-05,
+        "ci95_low": -3.3858954577725906e-05,
+        "ci95_high": 0.00019862945733522446,
+        "n": 30
+      },
+      "verifier_evaluations": {
+        "mean": 22542.4,
+        "ci95_low": 4182.266924914391,
+        "ci95_high": 40902.53307508561,
+        "n": 30
+      },
+      "exact_risk_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sampled_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "pruned_readings": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sample_draws": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "inconclusive": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "conflicting_accepts": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      }
+    }
+  },
+  "simp_sync": {
+    "completed": 30,
+    "metrics": {
+      "delivered_messages": {
+        "mean": 314.3666666666667,
+        "ci95_low": 306.77183455016774,
+        "ci95_high": 321.9614987831656,
+        "n": 30
+      },
+      "data_messages": {
+        "mean": 160.93333333333334,
+        "ci95_low": 157.35586662402517,
+        "ci95_high": 164.5108000426415,
+        "n": 30
+      },
+      "control_messages": {
+        "mean": 153.43333333333334,
+        "ci95_low": 149.37155689317734,
+        "ci95_high": 157.49510977348933,
+        "n": 30
+      },
+      "records": {
+        "mean": 393.53333333333336,
+        "ci95_low": 391.4981586527905,
+        "ci95_high": 395.5685080138762,
+        "n": 30
+      },
+      "disagreements": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "planning_seconds": {
+        "mean": 0.2947990300039237,
+        "ci95_low": 0.23325967096964356,
+        "ci95_high": 0.35633838903820386,
+        "n": 30
+      },
+      "average_entropy": {
+        "mean": 2.0553902378956486,
+        "ci95_low": 1.9846999565763308,
+        "ci95_high": 2.126080519214966,
+        "n": 30
+      },
+      "final_entropy": {
+        "mean": 8.238525137874927e-05,
+        "ci95_low": -3.3858954577725906e-05,
+        "ci95_high": 0.00019862945733522446,
+        "n": 30
+      },
+      "verifier_evaluations": {
+        "mean": 8769.6,
+        "ci95_low": 4917.789715479498,
+        "ci95_high": 12621.410284520502,
+        "n": 30
+      },
+      "exact_risk_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sampled_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "pruned_readings": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sample_draws": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "inconclusive": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "conflicting_accepts": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      }
+    }
+  },
+  "pac_sync": {
+    "completed": 30,
+    "metrics": {
+      "delivered_messages": {
+        "mean": 370.0,
+        "ci95_low": 366.34664240929703,
+        "ci95_high": 373.65335759070297,
+        "n": 30
+      },
+      "data_messages": {
+        "mean": 185.0,
+        "ci95_low": 183.17332120464852,
+        "ci95_high": 186.82667879535148,
+        "n": 30
+      },
+      "control_messages": {
+        "mean": 185.0,
+        "ci95_low": 183.17332120464852,
+        "ci95_high": 186.82667879535148,
+        "n": 30
+      },
+      "records": {
+        "mean": 399.0,
+        "ci95_low": 398.41986178793616,
+        "ci95_high": 399.58013821206384,
+        "n": 30
+      },
+      "disagreements": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "planning_seconds": {
+        "mean": 0.7983732099899499,
+        "ci95_low": 0.659454847811993,
+        "ci95_high": 0.9372915721679067,
+        "n": 30
+      },
+      "average_entropy": {
+        "mean": 2.04564782110408,
+        "ci95_low": 1.988228160735898,
+        "ci95_high": 2.103067481472262,
+        "n": 30
+      },
+      "final_entropy": {
+        "mean": 2.935618100176958e-05,
+        "ci95_low": 1.9396783001561408e-05,
+        "ci95_high": 3.931557900197775e-05,
+        "n": 30
+      },
+      "verifier_evaluations": {
+        "mean": 35466.0,
+        "ci95_low": 35223.893769947754,
+        "ci95_high": 35708.106230052246,
+        "n": 30
+      },
+      "exact_risk_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sampled_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "pruned_readings": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sample_draws": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "inconclusive": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "conflicting_accepts": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      }
+    }
+  },
+  "sprt_sync": {
+    "completed": 30,
+    "metrics": {
+      "delivered_messages": {
+        "mean": 370.0,
+        "ci95_low": 366.34664240929703,
+        "ci95_high": 373.65335759070297,
+        "n": 30
+      },
+      "data_messages": {
+        "mean": 185.0,
+        "ci95_low": 183.17332120464852,
+        "ci95_high": 186.82667879535148,
+        "n": 30
+      },
+      "control_messages": {
+        "mean": 185.0,
+        "ci95_low": 183.17332120464852,
+        "ci95_high": 186.82667879535148,
+        "n": 30
+      },
+      "records": {
+        "mean": 399.0,
+        "ci95_low": 398.41986178793616,
+        "ci95_high": 399.58013821206384,
+        "n": 30
+      },
+      "disagreements": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "planning_seconds": {
+        "mean": 0.9398283300009401,
+        "ci95_low": 0.8218350693854535,
+        "ci95_high": 1.0578215906164268,
+        "n": 30
+      },
+      "average_entropy": {
+        "mean": 2.04564782110408,
+        "ci95_low": 1.988228160735898,
+        "ci95_high": 2.103067481472262,
+        "n": 30
+      },
+      "final_entropy": {
+        "mean": 2.935618100176958e-05,
+        "ci95_low": 1.9396783001561408e-05,
+        "ci95_high": 3.931557900197775e-05,
+        "n": 30
+      },
+      "verifier_evaluations": {
+        "mean": 45600.0,
+        "ci95_low": 45250.12095774653,
+        "ci95_high": 45949.87904225347,
+        "n": 30
+      },
+      "exact_risk_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sampled_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "pruned_readings": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sample_draws": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "inconclusive": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "conflicting_accepts": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      }
+    }
+  },
+  "risk_sync": {
+    "completed": 30,
+    "metrics": {
+      "delivered_messages": {
+        "mean": 370.0,
+        "ci95_low": 366.34664240929703,
+        "ci95_high": 373.65335759070297,
+        "n": 30
+      },
+      "data_messages": {
+        "mean": 185.0,
+        "ci95_low": 183.17332120464852,
+        "ci95_high": 186.82667879535148,
+        "n": 30
+      },
+      "control_messages": {
+        "mean": 185.0,
+        "ci95_low": 183.17332120464852,
+        "ci95_high": 186.82667879535148,
+        "n": 30
+      },
+      "records": {
+        "mean": 399.0,
+        "ci95_low": 398.41986178793616,
+        "ci95_high": 399.58013821206384,
+        "n": 30
+      },
+      "disagreements": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "planning_seconds": {
+        "mean": 0.24889252666883596,
+        "ci95_low": 0.21432061084331086,
+        "ci95_high": 0.2834644424943611,
+        "n": 30
+      },
+      "average_entropy": {
+        "mean": 2.04564782110408,
+        "ci95_low": 1.988228160735898,
+        "ci95_high": 2.103067481472262,
+        "n": 30
+      },
+      "final_entropy": {
+        "mean": 2.935618100176958e-05,
+        "ci95_low": 1.9396783001561408e-05,
+        "ci95_high": 3.931557900197775e-05,
+        "n": 30
+      },
+      "verifier_evaluations": {
+        "mean": 1949.3333333333333,
+        "ci95_low": 1894.9393520570818,
+        "ci95_high": 2003.7273146095847,
+        "n": 30
+      },
+      "exact_risk_spaces": {
+        "mean": 623.6,
+        "ci95_low": 621.6081250872114,
+        "ci95_high": 625.5918749127886,
+        "n": 30
+      },
+      "sampled_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "pruned_readings": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "sample_draws": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "inconclusive": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "conflicting_accepts": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      }
+    }
+  },
+  "riskcount_sync": {
+    "completed": 30,
+    "metrics": {
+      "delivered_messages": {
+        "mean": 370.0,
+        "ci95_low": 366.34664240929703,
+        "ci95_high": 373.65335759070297,
+        "n": 30
+      },
+      "data_messages": {
+        "mean": 185.0,
+        "ci95_low": 183.17332120464852,
+        "ci95_high": 186.82667879535148,
+        "n": 30
+      },
+      "control_messages": {
+        "mean": 185.0,
+        "ci95_low": 183.17332120464852,
+        "ci95_high": 186.82667879535148,
+        "n": 30
+      },
+      "records": {
+        "mean": 399.0,
+        "ci95_low": 398.41986178793616,
+        "ci95_high": 399.58013821206384,
+        "n": 30
+      },
+      "disagreements": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "planning_seconds": {
+        "mean": 0.24025261667896605,
+        "ci95_low": 0.21136601728430982,
+        "ci95_high": 0.2691392160736223,
+        "n": 30
+      },
+      "average_entropy": {
+        "mean": 2.04564782110408,
+        "ci95_low": 1.988228160735898,
+        "ci95_high": 2.103067481472262,
+        "n": 30
+      },
+      "final_entropy": {
+        "mean": 2.935618100176958e-05,
+        "ci95_low": 1.9396783001561408e-05,
+        "ci95_high": 3.931557900197775e-05,
+        "n": 30
+      },
+      "verifier_evaluations": {
+        "mean": 881.3666666666667,
+        "ci95_low": 872.473054979854,
+        "ci95_high": 890.2602783534793,
+        "n": 30
+      },
+      "exact_risk_spaces": {
+        "mean": 623.6,
+        "ci95_low": 621.6081250872114,
+        "ci95_high": 625.5918749127886,
+        "n": 30
+      },
+      "sampled_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "pruned_readings": {
+        "mean": 658.9333333333333,
+        "ci95_low": 651.9372737910204,
+        "ci95_high": 665.9293928756462,
+        "n": 30
+      },
+      "sample_draws": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "inconclusive": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "conflicting_accepts": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      }
+    }
+  },
+  "hybridpac_sync": {
+    "completed": 30,
+    "metrics": {
+      "delivered_messages": {
+        "mean": 370.0,
+        "ci95_low": 366.34664240929703,
+        "ci95_high": 373.65335759070297,
+        "n": 30
+      },
+      "data_messages": {
+        "mean": 185.0,
+        "ci95_low": 183.17332120464852,
+        "ci95_high": 186.82667879535148,
+        "n": 30
+      },
+      "control_messages": {
+        "mean": 185.0,
+        "ci95_low": 183.17332120464852,
+        "ci95_high": 186.82667879535148,
+        "n": 30
+      },
+      "records": {
+        "mean": 399.0,
+        "ci95_low": 398.41986178793616,
+        "ci95_high": 399.58013821206384,
+        "n": 30
+      },
+      "disagreements": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "planning_seconds": {
+        "mean": 0.2464661433371172,
+        "ci95_low": 0.21290403353001,
+        "ci95_high": 0.2800282531442244,
+        "n": 30
+      },
+      "average_entropy": {
+        "mean": 2.04564782110408,
+        "ci95_low": 1.988228160735898,
+        "ci95_high": 2.103067481472262,
+        "n": 30
+      },
+      "final_entropy": {
+        "mean": 2.935618100176958e-05,
+        "ci95_low": 1.9396783001561408e-05,
+        "ci95_high": 3.931557900197775e-05,
+        "n": 30
+      },
+      "verifier_evaluations": {
+        "mean": 881.3666666666667,
+        "ci95_low": 872.473054979854,
+        "ci95_high": 890.2602783534793,
+        "n": 30
+      },
+      "exact_risk_spaces": {
+        "mean": 623.6,
+        "ci95_low": 621.6081250872114,
+        "ci95_high": 625.5918749127886,
+        "n": 30
+      },
+      "sampled_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "pruned_readings": {
+        "mean": 658.9333333333333,
+        "ci95_low": 651.9372737910204,
+        "ci95_high": 665.9293928756462,
+        "n": 30
+      },
+      "sample_draws": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "inconclusive": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "conflicting_accepts": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      }
+    }
+  },
+  "hybridsprt_sync": {
+    "completed": 30,
+    "metrics": {
+      "delivered_messages": {
+        "mean": 370.0,
+        "ci95_low": 366.34664240929703,
+        "ci95_high": 373.65335759070297,
+        "n": 30
+      },
+      "data_messages": {
+        "mean": 185.0,
+        "ci95_low": 183.17332120464852,
+        "ci95_high": 186.82667879535148,
+        "n": 30
+      },
+      "control_messages": {
+        "mean": 185.0,
+        "ci95_low": 183.17332120464852,
+        "ci95_high": 186.82667879535148,
+        "n": 30
+      },
+      "records": {
+        "mean": 399.0,
+        "ci95_low": 398.41986178793616,
+        "ci95_high": 399.58013821206384,
+        "n": 30
+      },
+      "disagreements": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "planning_seconds": {
+        "mean": 0.2376920833303302,
+        "ci95_low": 0.20764367677515438,
+        "ci95_high": 0.26774048988550603,
+        "n": 30
+      },
+      "average_entropy": {
+        "mean": 2.04564782110408,
+        "ci95_low": 1.988228160735898,
+        "ci95_high": 2.103067481472262,
+        "n": 30
+      },
+      "final_entropy": {
+        "mean": 2.935618100176958e-05,
+        "ci95_low": 1.9396783001561408e-05,
+        "ci95_high": 3.931557900197775e-05,
+        "n": 30
+      },
+      "verifier_evaluations": {
+        "mean": 881.3666666666667,
+        "ci95_low": 872.473054979854,
+        "ci95_high": 890.2602783534793,
+        "n": 30
+      },
+      "exact_risk_spaces": {
+        "mean": 623.6,
+        "ci95_low": 621.6081250872114,
+        "ci95_high": 625.5918749127886,
+        "n": 30
+      },
+      "sampled_spaces": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "pruned_readings": {
+        "mean": 658.9333333333333,
+        "ci95_low": 651.9372737910204,
+        "ci95_high": 665.9293928756462,
+        "n": 30
+      },
+      "sample_draws": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "inconclusive": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      },
+      "conflicting_accepts": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 30
+      }
+    }
+  }
+}

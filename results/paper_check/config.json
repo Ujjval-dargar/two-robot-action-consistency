@@ -1,0 +1,33 @@
+{
+  "policies": [
+    "always",
+    "never",
+    "exact_selective",
+    "exact_all",
+    "exact_bundle",
+    "hybridpac_bundle",
+    "hybridsprt_bundle"
+  ],
+  "python": "3.14.10",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "steps": 200,
+  "source": {
+    "mrac\\algorithms.py": "4e4ec6dd4d8667505c9b3ff2a2df0804d2e52c08762b57c26c2c4be74d94c77d",
+    "mrac\\improved.py": "c2bfab75bbb4f4598929ffe916e65b6ad9e0b0252c98650f000f95e115f335a5",
+    "mrac\\model.py": "ba6f9d2ece989e3f8f2c57e132b364921f030b7a82f0e64749f9806e2cad1240",
+    "mrac\\simulation.py": "f6c6e12c63ecb214cddcec62d8d6b771f2ece3faaca2d9c61d91c46822a67443",
+    "mrac\\spaces.py": "3da3e1d434ab1cefe04dc6410aa42895dec358d0ae325db285dbf02ad6070265",
+    "mrac\\__init__.py": "4d29fe1aa025c4375739537369ac898e6e9475847c6fdbec5c112b0c7771b917"
+  }
+}

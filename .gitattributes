@@ -1,0 +1,4 @@
+# Preserve source checksums in the recorded experiment manifests.
+*.py -text
+*.csv -text
+*.json -text

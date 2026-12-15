@@ -1,0 +1,271 @@
+{
+  "missions": {
+    "always": {
+      "planning_seconds": 0.048965009986811005,
+      "delivered_messages": 400.0,
+      "records": 400.0,
+      "disagreements": 0.0,
+      "average_entropy": 2.0690084377760822,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 0.0
+    },
+    "never": {
+      "planning_seconds": 0.5885566933233349,
+      "delivered_messages": 0.0,
+      "records": 0.0,
+      "disagreements": 169.13333333333333,
+      "average_entropy": 2.432450866337899,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 0.0
+    },
+    "exact_selective": {
+      "planning_seconds": 0.5947761499970511,
+      "delivered_messages": 396.2,
+      "records": 396.2,
+      "disagreements": 0.0,
+      "average_entropy": 2.04279197800263,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 7906.666666666667
+    },
+    "exact_sync": {
+      "planning_seconds": 0.2693734566596201,
+      "delivered_messages": 370.0,
+      "records": 399.0,
+      "disagreements": 0.0,
+      "average_entropy": 2.0456478211040796,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 2796.266666666667
+    },
+    "relaxed_sync": {
+      "planning_seconds": 0.5003190066682388,
+      "delivered_messages": 314.3666666666667,
+      "records": 393.53333333333336,
+      "disagreements": 0.0,
+      "average_entropy": 2.055390237895648,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 22542.4
+    },
+    "simp_sync": {
+      "planning_seconds": 0.2947990300039237,
+      "delivered_messages": 314.3666666666667,
+      "records": 393.53333333333336,
+      "disagreements": 0.0,
+      "average_entropy": 2.055390237895648,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 8769.6
+    },
+    "pac_sync": {
+      "planning_seconds": 0.7983732099899499,
+      "delivered_messages": 370.0,
+      "records": 399.0,
+      "disagreements": 0.0,
+      "average_entropy": 2.0456478211040796,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 35466.0
+    },
+    "sprt_sync": {
+      "planning_seconds": 0.9398283300009401,
+      "delivered_messages": 370.0,
+      "records": 399.0,
+      "disagreements": 0.0,
+      "average_entropy": 2.0456478211040796,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 45600.0
+    },
+    "risk_sync": {
+      "planning_seconds": 0.24889252666883596,
+      "delivered_messages": 370.0,
+      "records": 399.0,
+      "disagreements": 0.0,
+      "average_entropy": 2.0456478211040796,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 1949.3333333333333
+    },
+    "riskcount_sync": {
+      "planning_seconds": 0.24025261667896605,
+      "delivered_messages": 370.0,
+      "records": 399.0,
+      "disagreements": 0.0,
+      "average_entropy": 2.0456478211040796,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 881.3666666666667
+    },
+    "hybridpac_sync": {
+      "planning_seconds": 0.2464661433371172,
+      "delivered_messages": 370.0,
+      "records": 399.0,
+      "disagreements": 0.0,
+      "average_entropy": 2.0456478211040796,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 881.3666666666667
+    },
+    "hybridsprt_sync": {
+      "planning_seconds": 0.2376920833303302,
+      "delivered_messages": 370.0,
+      "records": 399.0,
+      "disagreements": 0.0,
+      "average_entropy": 2.0456478211040796,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 881.3666666666667
+    },
+    "exact_bundle": {
+      "planning_seconds": 0.24041369666750445,
+      "delivered_messages": 185.0,
+      "records": 399.0,
+      "disagreements": 0.0,
+      "average_entropy": 2.0456478211040796,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 2796.266666666667
+    },
+    "simp_bundle": {
+      "planning_seconds": 0.2591496633343013,
+      "delivered_messages": 160.93333333333334,
+      "records": 393.53333333333336,
+      "disagreements": 0.0,
+      "average_entropy": 2.055390237895648,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 8769.6
+    },
+    "hybridpac_bundle": {
+      "planning_seconds": 0.20611797999996875,
+      "delivered_messages": 185.0,
+      "records": 399.0,
+      "disagreements": 0.0,
+      "average_entropy": 2.0456478211040796,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 881.3666666666667
+    },
+    "hybridsprt_bundle": {
+      "planning_seconds": 0.20680823333391346,
+      "delivered_messages": 185.0,
+      "records": 399.0,
+      "disagreements": 0.0,
+      "average_entropy": 2.0456478211040796,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 881.3666666666667
+    },
+    "exact_sync_blocked": {
+      "planning_seconds": 0.24455296999994972,
+      "delivered_messages": 351.6,
+      "records": 398.2,
+      "disagreements": 6.7,
+      "average_entropy": 2.0458743546233897,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 3103.2
+    },
+    "exact_bundle_blocked": {
+      "planning_seconds": 0.2578959799994209,
+      "delivered_messages": 175.8,
+      "records": 398.2,
+      "disagreements": 6.7,
+      "average_entropy": 2.0458743546233897,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 3103.2
+    },
+    "simp_sync_blocked": {
+      "planning_seconds": 0.24399832999970386,
+      "delivered_messages": 293.6,
+      "records": 396.6,
+      "disagreements": 7.6,
+      "average_entropy": 2.0635006683940094,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 8009.6
+    },
+    "simp_bundle_blocked": {
+      "planning_seconds": 0.2517225300001428,
+      "delivered_messages": 150.4,
+      "records": 396.6,
+      "disagreements": 7.6,
+      "average_entropy": 2.0635006683940094,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 8009.6
+    },
+    "hybridpac_sync_blocked": {
+      "planning_seconds": 0.2196934099993996,
+      "delivered_messages": 351.2,
+      "records": 398.2,
+      "disagreements": 6.7,
+      "average_entropy": 2.0458743546233897,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 891.7
+    },
+    "hybridpac_bundle_blocked": {
+      "planning_seconds": 0.21310857999965266,
+      "delivered_messages": 175.6,
+      "records": 398.2,
+      "disagreements": 6.7,
+      "average_entropy": 2.0458743546233897,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 891.7
+    },
+    "hybridsprt_sync_blocked": {
+      "planning_seconds": 0.2118728100005683,
+      "delivered_messages": 351.2,
+      "records": 398.2,
+      "disagreements": 6.7,
+      "average_entropy": 2.0458743546233897,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 891.7
+    },
+    "hybridsprt_bundle_blocked": {
+      "planning_seconds": 0.21213656999971137,
+      "delivered_messages": 175.6,
+      "records": 398.2,
+      "disagreements": 6.7,
+      "average_entropy": 2.0458743546233897,
+      "sampled_spaces": 0.0,
+      "verifier_evaluations": 891.7
+    }
+  },
+  "frozen": {
+    "walk4": [
+      0.6511999999929685,
+      0.7116999986465089,
+      0.7346999991568737,
+      0.6601999994018115,
+      0.5724500042560976
+    ],
+    "walk8": [
+      0.7594000016979408,
+      0.8782500008237548,
+      0.9602499994798563,
+      0.6900500011397526,
+      0.6856499967398122
+    ],
+    "walk16": [
+      1.1450500023784116,
+      1.2403999971866142,
+      1.1470499994175043,
+      0.8759499978623353,
+      0.7368499973381404
+    ],
+    "walk32": [
+      1.9280999986222014,
+      1.6648000018903986,
+      1.6316000001097564,
+      1.3654499998665415,
+      1.326150002569193
+    ],
+    "relevant8": [
+      1.9744500023080036,
+      0.9471000012126751,
+      0.8214500012400094,
+      1.207950001116842,
+      1.1579499987419695
+    ],
+    "relevant16": [
+      6.142950001958525,
+      1.2397999998938758,
+      1.112550002289936,
+      1.3526000002457295,
+      1.3853999989805743
+    ],
+    "relevant24": [
+      40.493900000001304,
+      1.5628000001015607,
+      1.4400000036403071,
+      1.6221499972743914,
+      1.7389000022376422
+    ]
+  }
+}

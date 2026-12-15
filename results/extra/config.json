@@ -1,0 +1,19 @@
+{
+  "audit_repeats": 200,
+  "stable_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "gaps": [
+    1,
+    2,
+    4,
+    8,
+    12,
+    16
+  ],
+  "stable_caveat": "Constructed irrelevant-history case. A future relevance-aware exact method could prune this history without enumeration."
+}
